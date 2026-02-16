@@ -2,6 +2,12 @@
 
 🌆 Baltimore born, Carolina raised | 🤖 Builder of Disruptive Software Technology | 🧬 Saint Labs Founder
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-D34516?style=for-the-badge&logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
 ## Current Projects
 
 - 😇 [The SAINT Framework - Open Version](https://github.com/solanacryptodev/saint-framework-launcher-open) - this is a very early open-source version of the SAINT Framework launcher without a lot of added features.
